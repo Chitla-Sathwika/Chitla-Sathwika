@@ -43,7 +43,7 @@
 | Project | What it does | Tech Stack |
 |---|---|---|
 | **[AI Agent (Tigers and Goats](https://github.com/Chitla-Sathwika/Tigers-and-Goats-)** | Reinforcement-learning agent for real-time autonomous decision-making in a strategy game | Python, Q-Learning |
-| **[MediPlain](https://github.com/Chitla-Sathwika/Medipain)** | Full-stack healthcare app that explains medical bills and prescriptions in plain language; uses OCR + Claude Vision to read prescriptions and supports multiple languages | React, Vite, Tailwind (Vercel) · Node.js, Express (Render) · JWT Auth |
+| **[MediPlain](https://github.com/Chitla-Sathwika/MEDIPLAN.git)** | Full-stack healthcare app that explains medical bills and prescriptions in plain language; uses OCR + Claude Vision to read prescriptions and supports multiple languages | React, Vite, Tailwind (Vercel) · Node.js, Express (Render) · JWT Auth |
 | **[Library Management System](https://github.com/Chitla-Sathwika/Library-Management-System)** | Java desktop app for managing books and users, built to strengthen core OOP fundamentals | Java, OOP, Collections, File I/O |
 | **[SmartNest IoT Controller](https://github.com/Chitla-Sathwika/SmartNest-IoT-Controller)** | Android app to control IoT home devices, with real-time sync and usage charts | Java, MVVM, Firebase (Auth/Realtime DB/FCM), Room, MPAndroidChart |
 | **Smart Task Manager** | Full-stack Kanban-style task manager with authentication | React, Node.js, MongoDB, JWT |
