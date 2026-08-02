@@ -31,7 +31,7 @@
 
 ### 🏆 Achievements & Certifications
 
-- ✅ Solved **165+ Data Structures & Algorithms** problems on LeetCode
+- ✅ Solved **200+ Data Structures & Algorithms** problems on LeetCode
 - 🏅 Salesforce **AgentBlazer Champion**, plus Apex Specialist and Object Relationships Superbadges
 - 🥇 Finalist, Codeathon Competition at Azura 2023
 - 🤖 Built a Q-Learning based AI agent for a Tigers & Goats strategy game, improving win rate from 10% to 88% through reinforcement learning
